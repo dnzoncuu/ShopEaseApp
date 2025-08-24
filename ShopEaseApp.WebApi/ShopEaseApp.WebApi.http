@@ -1,0 +1,6 @@
+@ShopEaseApp.WebApi_HostAddress = http://localhost:5034
+
+GET {{ShopEaseApp.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
